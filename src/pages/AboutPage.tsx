@@ -8,34 +8,34 @@ import { fadeUp, staggerContainer } from '../utils/animations'
 export function AboutPage() {
   return (
     <PageMotion variants={fadeUp} initial="hidden" animate="visible" exit="exit">
-      <PageHeader eyebrow="About me" title="A production-minded React submission">
-        I built this take-home as a compact front-end system that favors explicit data flow,
-        accessible controls, and behavior that is easy to verify.
+      <PageHeader eyebrow="About" title="Find, match, and save your favorite pets">
+        Eulerity Pet Gallery is a calm, visual way to browse a live collection of pets, compare
+        their details, and download the images you want to keep.
       </PageHeader>
 
       <Content variants={staggerContainer} initial="hidden" animate="visible">
         <Section variants={fadeUp}>
-          <h2>What it demonstrates</h2>
+          <h2>Browse with focus</h2>
           <p>
-            The app fetches live pet data, keeps selection state shared across the gallery flow,
-            filters and sorts predictably, and downloads selected image files from their source
-            URLs.
+            The gallery brings each pet forward with a large image, name, description, and created
+            date. Search and sorting controls help narrow the collection without interrupting the
+            browsing flow.
           </p>
         </Section>
 
         <Section variants={fadeUp}>
-          <h2>Code approach</h2>
+          <h2>Build a collection</h2>
           <p>
-            The code is intentionally small: typed API access, one custom data hook, pure helpers
-            for search and sorting, and styled-components for layout and visual states.
+            Select one pet or many, review the selected count and estimated file size, then download
+            the original source images when your collection is ready.
           </p>
         </Section>
 
         <Section variants={fadeUp}>
-          <h2>Quality bar</h2>
+          <h2>Designed for every screen</h2>
           <p>
-            Components use semantic buttons, labels, visible focus states, responsive grids, and
-            direct tests for the behavior most likely to regress.
+            The experience adapts from a compact mobile list to a spacious desktop gallery, with
+            clear controls, readable cards, and motion that keeps interactions feeling responsive.
           </p>
         </Section>
 
